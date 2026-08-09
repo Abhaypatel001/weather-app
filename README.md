@@ -1,3 +1,4 @@
+live link : https://abhaypatel001.github.io/weather-app/
 # 🌤️ Weather App
 
 A responsive **Weather App** built using **HTML, CSS, and JavaScript** that fetches real-time weather information using the **OpenWeather API**.
